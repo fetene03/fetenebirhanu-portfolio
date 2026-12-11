@@ -1,1 +1,0 @@
-Data Center Project Photos
