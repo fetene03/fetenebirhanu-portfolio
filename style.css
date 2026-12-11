@@ -1643,14 +1643,43 @@ a {
     box-shadow: 0 0 18px rgba(54, 217, 245, 0.2);
 }
 
-/* GALLERY GRID */
+/* GALLERY GRID - HORIZONTAL SCROLL */
 
 .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
     gap: 22px;
     margin-top: 35px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding: 10px 2px 20px;
+    -webkit-overflow-scrolling: touch;
 }
+
+.gallery-grid .gallery-item {
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+}
+
+/* Smooth hover animation */
+
+.gallery-grid .gallery-item img {
+    transition: transform 0.4s ease;
+}
+
+.gallery-grid .gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .gallery-grid .gallery-item {
+        flex: 0 0 82%;
+    }
+}
+
 
 .gallery-item {
     position: relative;
