@@ -29,7 +29,7 @@
     <!-- Website Files -->
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-    
+  
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2PJJV03M7"></script>
 <script>
@@ -112,6 +112,7 @@
 
                 <div class="hero-buttons">
 
+                    
 <a href="Fetene-Birhanu-CV.pdf"
    class="btn btn-primary"
    download
@@ -139,24 +140,25 @@
             </div>
 
 
-            <!-- TECHNICAL VISUAL PLACEHOLDER -->
-            <div class="hero-visual"
-                 role="img"
-                 aria-label="Data center infrastructure visual">
+            
+<!-- PROFESSIONAL PROFILE PHOTO -->
+<div class="hero-visual profile-visual">
 
-                <div class="visual-card">
-                    <span class="visual-icon">▦</span>
-                    <h3>DATA CENTER</h3>
-                    <p>Infrastructure</p>
-                </div>
+    <div class="profile-photo-frame">
 
-                <div class="visual-card visual-card-small">
-                    <span class="visual-icon">⌘</span>
-                    <h3>NETWORK</h3>
-                    <p>Connectivity</p>
-                </div>
+        <img
+            src="images/profile.jpg"
+            alt=""
+            class="profile-photo">
 
-            </div>
+    </div>
+
+    <div class="profile-caption">
+        <h3>FETENE BIRHANU</h3>
+        <p>IT Infrastructure Project Manager</p>
+    </div>
+
+</div>
 
         </section>
 
@@ -731,7 +733,7 @@
             <div class="services-grid">
 
                 <article class="service-card">
-                    <h3>Data Center Infrastructure Consulting</h3>
+                    <h3>Data Center Infrastructure Support</h3>
                     <p>
                         Support for server room infrastructure,
                         server rack installation, structured cabling,
@@ -925,7 +927,7 @@
 
                 <p>
                     Have an IT infrastructure project, need technical
-                    support, or looking for a reliable professional?
+                    support, or looking for reliable IT infrastructure support?
                     Let's discuss your requirements.
                 </p>
             </div>
@@ -995,6 +997,97 @@
                 </div>
 
             </div>
+
+<!-- Contact Form -->
+<div class="contact-form-wrapper">
+
+    <h3>Send Me a Message</h3>
+
+    <p>
+        Fill out the form below and I will get back to you.
+    </p>
+
+    <form
+        class="contact-form"
+        action="https://formspree.io/f/xrpkpvdv"
+        method="POST">
+
+        <div class="form-group">
+            <label for="contact-name">Full Name *</label>
+            <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Enter your full name"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="contact-email">Email Address *</label>
+            <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="Enter your email address"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="contact-phone">Phone / WhatsApp</label>
+            <input
+                type="tel"
+                id="contact-phone"
+                name="phone"
+                placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+            <label for="inquiry-type">Inquiry Type *</label>
+            <select
+                id="inquiry-type"
+                name="inquiry_type"
+                required>
+
+                <option value="">Select inquiry type</option>
+                <option value="Business / IT Project">Business / IT Project</option>
+                <option value="Job Opportunity">Job Opportunity</option>
+                <option value="IT Consultation">IT Consultation</option>
+                <option value="Technical Support">Technical Support</option>
+                <option value="Other">Other</option>
+
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="contact-subject">Subject</label>
+            <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Enter message subject">
+        </div>
+
+        <div class="form-group">
+            <label for="contact-message">Your Message *</label>
+            <textarea
+                id="contact-message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                required></textarea>
+        </div>
+
+        <button type="submit" class="contact-submit">
+            Send Message
+        </button>
+
+<button type="button" class="whatsapp-submit" id="whatsapp-submit">
+    Send via WhatsApp
+</button>
+
+    </form>
+
+</div>
 
         </section>
 
