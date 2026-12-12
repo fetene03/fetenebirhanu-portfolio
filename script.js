@@ -165,3 +165,54 @@ if (gallery) {
     });
 }
 
+// 5. Gallery Auto Scroll
+
+const galleryTrack = document.querySelector(".gallery-grid");
+
+if (galleryTrack) {
+    let autoScrollTimer;
+    let isPaused = false;
+
+    function startGalleryAutoScroll() {
+        clearInterval(autoScrollTimer);
+
+        autoScrollTimer = setInterval(() => {
+            if (isPaused) return;
+
+            const maxScroll =
+                galleryTrack.scrollWidth - galleryTrack.clientWidth;
+
+            if (maxScroll <= 0) return;
+
+            const nextPosition = galleryTrack.scrollLeft + 1;
+
+            if (nextPosition >= maxScroll) {
+                galleryTrack.scrollTo({
+                    left: 0,
+                    behavior: "smooth"
+                });
+            } else {
+                galleryTrack.scrollLeft = nextPosition;
+            }
+
+        }, 50);
+    }
+
+    galleryTrack.addEventListener("touchstart", () => {
+        isPaused = true;
+    });
+
+    galleryTrack.addEventListener("touchend", () => {
+        isPaused = false;
+    });
+
+    galleryTrack.addEventListener("mouseenter", () => {
+        isPaused = true;
+    });
+
+    galleryTrack.addEventListener("mouseleave", () => {
+        isPaused = false;
+    });
+
+    startGalleryAutoScroll();
+}
