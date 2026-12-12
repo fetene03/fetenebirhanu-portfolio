@@ -216,3 +216,51 @@ if (galleryTrack) {
 
     startGalleryAutoScroll();
 }
+
+
+/* 6. WhatsApp Contact Form */
+
+const whatsappButton =
+    document.querySelector("#whatsapp-submit");
+
+const contactForm =
+    document.querySelector(".contact-form");
+
+if (whatsappButton && contactForm) {
+
+    whatsappButton.addEventListener("click", () => {
+
+        if (!contactForm.reportValidity()) {
+            return;
+        }
+
+        const formData = new FormData(contactForm);
+
+        const name = formData.get("name");
+        const email = formData.get("email");
+        const phone = formData.get("phone") || "Not provided";
+        const inquiry = formData.get("inquiry_type");
+        const subject = formData.get("subject") || "Not provided";
+        const message = formData.get("message");
+
+        const whatsappMessage =
+`Hello Fetene,
+
+I would like to contact you through your portfolio website.
+
+Full Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Inquiry Type: ${inquiry}
+Subject: ${subject}
+
+Message:
+${message}`;
+
+        const whatsappURL =
+            "https://wa.me/251912820967?text=" +
+            encodeURIComponent(whatsappMessage);
+
+        window.location.assign(whatsappURL);
+    });
+}
