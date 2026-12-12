@@ -1652,7 +1652,7 @@ a {
     overflow-x: auto;
     overflow-y: hidden;
     scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
+    scroll-snap-type: none;
     padding: 10px 2px 20px;
     -webkit-overflow-scrolling: touch;
 }
@@ -1887,5 +1887,33 @@ a {
 
     .gallery-placeholder {
         min-height: 200px;
+    }
+}
+/* GALLERY TITLE SIZE */
+
+.gallery-section .section-heading h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+@media (max-width: 600px) {
+    .gallery-section .section-heading h2 {
+        font-size: 36px;
+    }
+}
+/* GALLERY FILTER BUTTON SIZE */
+
+.gallery-filters .gallery-filter {
+    font-size: 16px;
+    padding: 12px 22px;
+    font-weight: 600;
+    border-radius: 30px;
+}
+
+@media (max-width: 600px) {
+    .gallery-filters .gallery-filter {
+        font-size: 15px;
+        padding: 11px 17px;
     }
 }
