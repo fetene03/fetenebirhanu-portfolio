@@ -1917,3 +1917,223 @@ a {
         padding: 11px 17px;
     }
 }
+
+/* =================================
+   CONTACT FORM DESIGN
+================================= */
+
+.contact-form-wrapper {
+    width: 100%;
+    max-width: 850px;
+    margin: 60px auto 0;
+    padding: 35px;
+    background: rgba(15, 29, 55, 0.75);
+    border: 1px solid rgba(0, 195, 255, 0.18);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.contact-form-wrapper h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.contact-form-wrapper > p {
+    color: #aebbd0;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #e5edf8;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    background: #0b1830;
+    color: #ffffff;
+    border: 1px solid #263c5c;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #8292aa;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #00c3ff;
+    box-shadow: 0 0 0 3px rgba(0, 195, 255, 0.12);
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.form-group:last-of-type {
+    grid-column: 1 / -1;
+}
+
+.contact-submit {
+    grid-column: 1 / -1;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #007bff, #00c3ff);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.contact-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 195, 255, 0.25);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .contact-form-wrapper {
+        padding: 22px 17px;
+        margin-top: 40px;
+    }
+
+    .contact-form-wrapper h3 {
+        font-size: 22px;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .form-group:last-of-type {
+        grid-column: auto;
+    }
+
+    .contact-submit {
+        width: 100%;
+    }
+}
+
+/* WhatsApp Contact Button */
+
+.whatsapp-submit {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 15px 25px;
+    margin-top: -10px;
+    border: 1px solid #25D366;
+    border-radius: 9px;
+    background: transparent;
+    color: #25D366;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-submit:hover {
+    background: #25D366;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.2);
+}
+
+/* =================================
+   PROFESSIONAL PROFILE PHOTO
+================================= */
+
+.profile-visual {
+    padding: 30px 20px;
+    min-height: 420px;
+}
+
+.profile-photo-frame {
+    width: 260px;
+    height: 290px;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 3px solid var(--cyan);
+    box-shadow: 0 0 30px rgba(0, 195, 255, 0.2);
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.profile-caption {
+    text-align: center;
+}
+
+.profile-caption h3 {
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.profile-caption p {
+    color: var(--cyan);
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .profile-visual {
+        min-height: auto;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .profile-photo-frame {
+        width: 180px;
+        height: 210px;
+        margin: 0 auto;
+    }
+}
