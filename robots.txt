@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://fetenebirhanu-portfolio.netlify.app/sitemap.xml
+Sitemap: https://fetene03.github.io/fetenebirhanu-portfolio/sitemap.xml
