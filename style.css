@@ -167,8 +167,8 @@ a {
 }
 
 .btn-primary {
-    background: var(--blue);
-    color: white;
+    background: #075fdb;
+    color: #ffffff;
 }
 
 .btn-primary:hover {
