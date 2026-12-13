@@ -2137,3 +2137,55 @@ a {
         margin: 0 auto;
     }
 }
+
+/* SOLAR PROJECT VISUAL */
+.solar-visual {
+    background:
+        linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(7, 20, 38, 0.95)),
+        linear-gradient(135deg, #26364A, #071426);
+    border-bottom: 2px solid #F59E0B;
+}
+
+.solar-visual span {
+    color: #FBBF24;
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+/* ELECTRICAL PROJECT VISUAL */
+.electrical-visual {
+    background:
+        linear-gradient(135deg, rgba(54, 217, 245, 0.18), rgba(7, 20, 38, 0.95)),
+        linear-gradient(135deg, #163A50, #071426);
+    border-bottom: 2px solid #36D9F5;
+}
+
+.electrical-visual span {
+    color: #36D9F5;
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+/* SOLAR PROJECT PHOTO */
+
+.project-visual.solar-visual {
+    background:
+        linear-gradient(
+            rgba(7, 20, 38, 0.35),
+            rgba(7, 20, 38, 0.55)
+        ),
+        url("images/solar-electrical/solar1.jpg")
+        center / cover no-repeat;
+}
+
+
+/* ELECTRICAL PROJECT PHOTO */
+.electrical-visual {
+    background:
+        linear-gradient(
+            rgba(7, 20, 38, 0.35),
+            rgba(7, 20, 38, 0.55)
+        ),
+        url("images/solar-electrical/electrical1.jpg")
+        center / cover no-repeat;
+}
