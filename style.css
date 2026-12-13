@@ -2189,3 +2189,35 @@ a {
         url("images/solar-electrical/electrical1.jpg")
         center / cover no-repeat;
 }
+
+/* PROJECT CARD PHOTO BACKGROUNDS */
+
+.project-visual.data-center-visual {
+    background:
+        linear-gradient(
+            rgba(7, 20, 38, 0.35),
+            rgba(7, 20, 38, 0.55)
+        ),
+        url("images/gallery/Data-Center/20260523_120404.jpg")
+        center / cover no-repeat;
+}
+
+.project-visual.network-visual {
+    background:
+        linear-gradient(
+            rgba(7, 20, 38, 0.35),
+            rgba(7, 20, 38, 0.55)
+        ),
+        url("images/gallery/networking/IMG_20260918_120949_558.jpg")
+        center / cover no-repeat;
+}
+
+.project-visual.cctv-visual {
+    background:
+        linear-gradient(
+            rgba(7, 20, 38, 0.35),
+            rgba(7, 20, 38, 0.55)
+        ),
+        url("images/gallery/cctv/1765184468919.jpg")
+        center / cover no-repeat;
+}
