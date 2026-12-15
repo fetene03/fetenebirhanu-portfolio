@@ -2253,3 +2253,23 @@ color: #FFFFFF;
         url("images/gallery/cctv/1765184468919.jpg")
         center / cover no-repeat;
 }
+/* ACCESSIBILITY: SKIP TO CONTENT */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 10000;
+    padding: 12px 20px;
+    background: #007bff;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.skip-link:focus {
+    top: 15px;
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
