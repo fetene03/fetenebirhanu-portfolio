@@ -1692,6 +1692,7 @@ a {
     border: 1px solid var(--border);
     border-radius: 16px;
     background: var(--bg-card);
+color: #FFFFFF;
     cursor: pointer;
     text-align: left;
     transition: transform 0.35s ease,
